@@ -522,8 +522,8 @@ const output = {
   ],
 };
 
-const outPath = path.join(__dirname, '../../edge-case-prompt-tests.json');
+const outPath = path.join(__dirname, '../../docs/test-results/edge-case-prompt-tests.json');
 writeFileSync(outPath, JSON.stringify(output, null, 2));
-console.log(`\nResults written to edge-case-prompt-tests.json`);
+console.log(`\nResults written to docs/test-results/edge-case-prompt-tests.json`);
 
 if (failed > 0) process.exit(1);

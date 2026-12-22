@@ -507,8 +507,8 @@ const output = {
   ],
 };
 
-const outPath = path.join(__dirname, '../../edit-flow-tests.json');
+const outPath = path.join(__dirname, '../../docs/test-results/edit-flow-tests.json');
 writeFileSync(outPath, JSON.stringify(output, null, 2));
-console.log(`\nResults written to edit-flow-tests.json`);
+console.log(`\nResults written to docs/test-results/edit-flow-tests.json`);
 
 if (failed > 0) process.exit(1);

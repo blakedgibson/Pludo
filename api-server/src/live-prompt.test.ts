@@ -304,7 +304,7 @@ const output = {
     'Full-pipeline (Meshy done) verification is not included — asset URL checks require 3-5 min per generation.',
   ],
 };
-writeFileSync(path.join(__dirname, '../../live-prompt-tests.json'), JSON.stringify(output, null, 2));
-console.log('\nResults written to live-prompt-tests.json');
+writeFileSync(path.join(__dirname, '../../docs/test-results/live-prompt-tests.json'), JSON.stringify(output, null, 2));
+console.log('\nResults written to docs/test-results/live-prompt-tests.json');
 
 if (failed > 0) process.exit(1);
