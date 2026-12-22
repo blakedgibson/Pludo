@@ -1,5 +1,7 @@
 # Pludo
 
+[![CI](https://github.com/blakedgibson/Pludo/actions/workflows/ci.yml/badge.svg)](https://github.com/blakedgibson/Pludo/actions/workflows/ci.yml)
+
 **Make 3D games on your phone and play them with friends.**
 
 Pludo is a mobile game-creation platform. Build a world in a touch-first 3D editor, script it in Lua, and jump straight into real-time multiplayer.
@@ -36,6 +38,7 @@ Pludo is a mobile game-creation platform. Build a world in a touch-first 3D edit
 | `native-shell/` | Expo / React Native app that embeds the Unity build |
 | `api-server/` | Node.js + TypeScript server: game rooms, Lua runtime, physics, moderation |
 | `supabase/migrations/` | Postgres schema (users, friends, games, inventory, moderation) |
+| `docs/` | Design notes, bug-fix write-ups and recorded test results |
 
 ## Getting started
 

@@ -1,7 +1,7 @@
 #!/usr/bin/env node
 // Reads Supabase forge_games for the 7 most-recent rows, downloads each thumbnail_url,
 // inspects size + JPEG dimensions, and writes the runtime sections back into
-// thumbnail-spawn-fix.json. Run after forging the 7 template test games and opening
+// docs/fixes/thumbnail-spawn-fix.json. Run after forging the 7 template test games and opening
 // each in the editor (so the spawn-point captures fire).
 //
 // Usage:
@@ -14,7 +14,7 @@ const { writeFileSync, readFileSync, existsSync, mkdirSync } = require('node:fs'
 const path = require('node:path');
 
 const ROOT          = path.resolve(__dirname, '..');
-const JSON_PATH     = path.join(ROOT, 'thumbnail-spawn-fix.json');
+const JSON_PATH     = path.join(ROOT, 'docs', 'fixes', 'thumbnail-spawn-fix.json');
 const SAMPLES_DIR   = path.join(ROOT, 'thumbnail-samples');
 const SUPABASE_URL  = 'https://daahlworuhbdindjepyg.supabase.co';
 const SUPABASE_ANON =
